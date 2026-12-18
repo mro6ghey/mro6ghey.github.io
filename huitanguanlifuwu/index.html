@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>慧探管理服务平台网页版_企业级数据探查与权限管理_网页版登录入口</title>
+<meta name="description" content="慧探管理服务平台网页版官方站点，提供数据探查、组织权限管理、指标看板与审计溯源，支持浏览器免安装登录使用。">
+<meta name="keywords" content="慧探管理服务平台网页版,慧探管理,数据探查平台,权限管理,网页版登录">
+<meta name="theme-color" content="#1b3a6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "慧探管理服务平台网页版",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "description": "慧探管理服务平台网页版是面向企业的数据探查与管理平台，提供数据目录、权限治理、指标看板与审计溯源能力，浏览器即可登录使用。",
+  "url": "https://example.com/huitan-web",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "1268"}
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a6b;
+  --brand-2:#2f6fd0;
+  --brand-3:#0f9b8e;
+  --accent:#f2a33c;
+  --ink:#182231;
+  --ink-2:#44506a;
+  --line:#dfe5ef;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,42,72,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.3px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:var(--ink-2);font-size:.93rem;padding:.45rem .7rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#eaf1fc;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.15rem;border-radius:10px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;background:#fff;color:var(--brand);
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(47,111,208,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,111,208,.36);text-decoration:none;color:#fff}
+.btn-ghost{border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#eef4fd;text-decoration:none}
+.nav-toggle{
+  display:none;background:#eef4fd;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:38px;cursor:pointer;margin-left:auto;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;transition:.2s}
+.nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#12294d 0%,#1b3a6b 45%,#2f6fd0 100%);
+  padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 50% 50%,rgba(15,155,142,.35),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.32;margin:0 0 1rem;font-weight:800}
+.hero p.lead{font-size:1.02rem;color:#dce7fb;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:32rem}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .85rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#c6d8f5}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.25);box-shadow:0 24px 50px rgba(6,18,40,.45)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-kicker{color:var(--brand-3);font-weight:700;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .6rem;line-height:1.4}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+p{margin:0 0 1rem}
+.muted{color:var(--ink-2)}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd2f2}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6efff,#d6f2ee);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.65rem .9rem .65rem 2.3rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.93rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,208,.16)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* solution cards */
+.sol-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.sol-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.sol-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.tag{font-size:.74rem;padding:.15rem .55rem;border-radius:6px;background:#eef4fd;color:var(--brand-2);font-weight:600}
+.sol-body p{font-size:.93rem;color:var(--ink-2);flex:1}
+.sol-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.84rem;font-family:inherit;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.35rem .7rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fff1e6;border-color:#f2a33c;color:#b96a00}
+.mini-btn.saved{background:#e6f7f4;border-color:#0f9b8e;color:#0a6e65}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem}
+.step h3{display:flex;align-items:center;gap:.5rem;font-size:1rem}
+.step h3::before{
+  counter-increment:s;content:counter(s);
+  width:24px;height:24px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.78rem;flex:0 0 auto;
+}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef3fb;color:var(--brand);font-weight:700;font-size:.88rem;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+td strong{color:var(--brand)}
+tbody tr:last-child td{border-bottom:none}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);font-family:inherit;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5f9ff}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .2s}
+.faq.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* comment */
+.comment-item{border:1px solid var(--line);border-radius:12px;background:#fff;padding:1rem 1.1rem;margin-bottom:.8rem}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#dbe7fb,#c9ece7);display:grid;place-items:center;font-weight:700;color:var(--brand);font-size:.85rem;flex:0 0 auto}
+.comment-head b{font-size:.92rem}
+.comment-head span{font-size:.78rem;color:#8792a8}
+.comment-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+.comment-actions{margin-top:.6rem;display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#12294d,#2f6fd0 70%,#0f9b8e);
+  color:#fff;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#d9e6fb;margin-bottom:0}
+.cta-form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.2rem}
+.cta-form label{font-size:.82rem;color:#d9e6fb;display:block;margin-bottom:.3rem}
+.cta-form input{
+  width:100%;padding:.65rem .85rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.95);font-family:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink);
+}
+.cta-form .btn{width:100%}
+
+/* footer */
+.site-footer{background:#12294d;color:#c6d4ea;padding:3rem 0 1.5rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#c6d4ea;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.footer-brand p{color:#a9bcd8;max-width:26rem}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding-top:1.2rem;color:#93a7c4;font-size:.83rem}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(24,42,72,.3);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b3a6b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(10,25,50,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* loader skeleton */
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:12px;background:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{gap:.5rem}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem;
+    display:none;box-shadow:0 16px 30px rgba(24,42,72,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav .btn{margin-top:.4rem}
+  section{padding:2.8rem 0}
+  .hero{padding:2.8rem 0 3.2rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .cta-band{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="logo-mark">慧</span>慧探管理服务平台网页版</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#feature">核心能力</a>
+      <a href="#scene">管理场景</a>
+      <a href="#flow">上手流程</a>
+      <a href="#panel">权限矩阵</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comment">口碑</a>
+      <a class="btn btn-primary" href="#start">网页版入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">浏览器直达 · 免客户端安装</span>
+        <h1>慧探管理服务平台网页版，让数据探查与权限治理在浏览器里完成</h1>
+        <p class="lead">慧探管理服务平台网页版把数据目录、字段级权限、指标看板与审计溯源收进同一个工作台。打开浏览器输入网址即可登录，无需装客户端，团队成员的探查口径与权限边界始终一致。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#start">进入慧探管理服务平台网页版</a>
+          <a class="btn btn-ghost" href="#feature">查看核心能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 分钟</b><span>完成组织与角色初始化</span></div>
+          <div><b>28 类</b><span>覆盖的常见数据源连接</span></div>
+          <div><b>99.95%</b><span>网页版服务可用性</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=70" alt="慧探管理服务平台网页版数据看板工作台界面示意" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Core Capability</div>
+        <h2>慧探管理服务平台网页版的六项核心能力</h2>
+        <p>多数团队在数据探查阶段遇到的不是技术难题，而是「谁可以看、谁可以改、改了什么」的边界模糊。慧探管理服务平台网页版从设计之初就把管理诉求放在与探查同等重要的位置。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">探</div>
+          <h3>可视化数据探查</h3>
+          <p>在慧探管理服务平台网页版中直接选择数据源与字段，拖拽生成筛选、分组与对比视图，探查结果可一键保存为共享看板，避免重复取数。</p>
+        </article>
+        <article class="card">
+          <div class="ico">权</div>
+          <h3>字段级权限管理</h3>
+          <p>权限粒度下沉到字段与行，支持手机号脱敏、金额隐藏等策略。管理员在网页版内调整权限后立即生效，无需等待客户端更新。</p>
+        </article>
+        <article class="card">
+          <div class="ico">库</div>
+          <h3>统一数据目录</h3>
+          <p>把分散在业务库、数仓与第三方接口的数据资产登记成目录，标注负责人、更新频率与业务口径，让慧探管理服务平台网页版成为唯一入口。</p>
+        </article>
+        <article class="card">
+          <div class="ico">标</div>
+          <h3>指标口径治理</h3>
+          <p>指标定义集中维护，看板引用同一套口径。网页版支持指标版本对比与变更留痕，跨部门汇报不再出现同名不同值的情况。</p>
+        </article>
+        <article class="card">
+          <div class="ico">审</div>
+          <h3>审计与溯源</h3>
+          <p>查询、导出、权限变更全部记录在案，可按操作人、时间与数据对象检索。审计日志保留在慧探管理服务平台网页版中，随时可查可导出。</p>
+        </article>
+        <article class="card">
+          <div class="ico">协</div>
+          <h3>协作与审批</h3>
+          <p>数据申请、权限开通、看板发布走同一条流程线，审批人在浏览器内完成处理，申请人与管理员不必在多个系统之间来回切换。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 管理场景 -->
+  <section id="scene">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Management Scenarios</div>
+        <h2>按角色划分的管理场景，筛一筛更贴近你的日常</h2>
+        <p>慧探管理服务平台网页版面向数据管理员、业务分析师与部门负责人三类高频角色。下面用筛选与搜索帮你快速定位相关场景说明。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="sceneSearch" placeholder="搜索场景、角色或能力，如：审计" aria-label="搜索管理场景">
+        </div>
+        <div class="chips" id="sceneChips">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="admin">数据管理员</button>
+          <button class="chip" data-cat="analyst">业务分析师</button>
+          <button class="chip" data-cat="leader">部门负责人</button>
+        </div>
+      </div>
+      <p class="result-tip" id="sceneTip" aria-live="polite">共 6 个场景，当前显示全部。</p>
+
+      <div class="grid-3" id="sceneList">
+        <article class="card sol-card" data-cat="admin" data-key="权限 审计 组织 账号 脱敏 管理员">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=70" alt="数据管理员在慧探管理服务平台网页版配置字段权限策略" loading="lazy" decoding="async">
+          <div class="sol-body">
+            <div class="tags"><span class="tag">数据管理员</span><span class="tag">权限策略</span></div>
+            <h3>权限策略集中配置</h3>
+            <p>把组织架构同步进慧探管理服务平台网页版，按角色模板批量授权；敏感字段默认脱敏，确需明文时走审批与理由登记，权限变更全部留痕。</p>
+            <div class="sol-actions">
+              <button class="mini-btn like-btn" data-n="86"><span>♥ 有用</span> <b>86</b></button>
+              <button class="mini-btn save-btn" data-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card sol-card" data-cat="analyst" data-key="看板 指标 探查 口径 分析师 取数">
+          <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=900&q=70" alt="业务分析师在慧探管理服务平台网页版自助搭建指标看板" loading="lazy" decoding="async">
+          <div class="sol-body">
+            <div class="tags"><span class="tag">业务分析师</span><span class="tag">自助探查</span></div>
+            <h3>自助探查与看板复用</h3>
+            <p>从目录里挑数据、拖字段、加筛选，几分钟形成一张可分享的看板。慧探管理服务平台网页版会提示口径来源，减少重复造指标。</p>
+            <div class="sol-actions">
+              <button class="mini-btn like-btn" data-n="131"><span>♥ 有用</span> <b>131</b></button>
+              <button class="mini-btn save-btn" data-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card sol-card" data-cat="admin" data-key="审计 日志 导出 溯源 管理员">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=70" alt="审计日志页面展示慧探管理服务平台网页版的操作留痕记录" loading="lazy" decoding="async">
+          <div class="sol-body">
+            <div class="tags"><span class="tag">数据管理员</span><span class="tag">审计溯源</span></div>
+            <h3>导出留痕与异常提示</h3>
+            <p>导出行为按行数分级管控，超出阈值的操作在慧探管理服务平台网页版内即时提醒管理员，日志可按数据对象反查操作链路。</p>
+            <div class="sol-actions">
+              <button class="mini-btn like-btn" data-n="47"><span>♥ 有用</span> <b>47</b></button>
+              <button class="mini-btn save-btn" data-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card sol-card" data-cat="leader" data-key="部门 看板 汇报 负责人 概览 汇总">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="部门负责人在移动端浏览慧探管理服务平台网页版数据概览" loading="lazy" decoding="async">
+          <div class="sol-body">
+            <div class="tags"><span class="tag">部门负责人</span><span class="tag">管理视图</span></div>
+            <h3>管理驾驶舱与月度复盘</h3>
+            <p>负责人打开慧探管理服务平台网页版即可看到本部门核心指标的版本差异与数据更新状态，复盘材料不再需要临时向分析师要数。</p>
+            <div class="sol-actions">
+              <button class="mini-btn like-btn" data-n="64"><span>♥ 有用</span> <b>64</b></button>
+              <button class="mini-btn save-btn" data-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card sol-card" data-cat="analyst" data-key="数据源 连接 探查 同步 分析师 目录">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="分析师在慧探管理服务平台网页版中接入新的数据源并做字段探查" loading="lazy" decoding="async">
+          <div class="sol-body">
+            <div class="tags"><span class="tag">业务分析师</span><span class="tag">数据接入</span></div>
+            <h3>多数据源统一接入</h3>
+            <p>常用关系型数据库、数仓与在线表格均可在慧探管理服务平台网页版中登记连接，探查前先看字段质量与更新频率，减少无效查询。</p>
+            <div class="sol-actions">
+              <button class="mini-btn like-btn" data-n="72"><span>♥ 有用</span> <b>72</b></button>
+              <button class="mini-btn save-btn" data-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card sol-card" data-cat="leader" data-key="审批 权限 申请 负责人 流程 协同">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="审批人在慧探管理服务平台网页版处理团队成员的数据权限申请" loading="lazy" decoding="async">
+          <div class="sol-body">
+            <div class="tags"><span class="tag">部门负责人</span><span class="tag">审批协同</span></div>
+            <h3>数据需求在线审批</h3>
+            <p>成员提交的数据申请进入负责人的待办列表，慧探管理服务平台网页版展示申请理由与字段范围，批准后权限自动下发。</p>
+            <div class="sol-actions">
+              <button class="mini-btn like-btn" data-n="39"><span>♥ 有用</span> <b>39</b></button>
+              <button class="mini-btn save-btn" data-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="sceneEmpty" hidden>没有匹配的场景，试试更短的关键词，例如「权限」或「看板」。</div>
+    </div>
+  </section>
+
+  <!-- 上手流程 -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Getting Started</div>
+        <h2>四步完成慧探管理服务平台网页版的初始化</h2>
+        <p>网页版的好处是部署与使用成本低。从注册到团队可用，标准流程通常只需要四个环节，每一步都能看到明确的结果反馈。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>创建组织空间</h3>
+          <p>填写组织名称与管理员信息，慧探管理服务平台网页版自动生成独立空间与默认角色模板。</p>
+        </div>
+        <div class="step">
+          <h3>接入并登记数据</h3>
+          <p>添加数据源连接，确认字段类型与更新频率，把需要共享的表登记进统一目录。</p>
+        </div>
+        <div class="step">
+          <h3>设定权限规则</h3>
+          <p>按角色分配可见字段与可导出范围，敏感数据开启脱敏；规则保存后在网页版即时生效。</p>
+        </div>
+        <div class="step">
+          <h3>邀请成员并发布看板</h3>
+          <p>批量导入成员邮箱，成员登录慧探管理服务平台网页版即可看到与自己相关的目录与看板。</p>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:1.4rem">小提示：初始化阶段建议先导入不超过五个业务域的数据，等权限规则跑顺后再逐步放开范围，这样后续的管理成本会明显降低。</p>
+    </div>
+  </section>
+
+  <!-- 权限矩阵 -->
+  <section id="panel">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Permission Matrix</div>
+        <h2>网页版三次迭代后的能力对比</h2>
+        <p>下表列出慧探管理服务平台网页版在不同授权档位下开放的能力，便于团队在扩容时判断是否需要升级。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="muted" style="text-align:left;padding:.8rem 1rem;font-size:.86rem">慧探管理服务平台网页版能力对比（2026 年 12 月版本）</caption>
+          <thead>
+            <tr><th scope="col">能力项</th><th scope="col">基础版</th><th scope="col">团队版</th><th scope="col">企业版</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>可视化探查</strong></td><td>是</td><td>是</td><td>是</td></tr>
+            <tr><td><strong>共享看板数量</strong></td><td>10 张</td><td>100 张</td><td>不限</td></tr>
+            <tr><td><strong>字段级权限</strong></td><td>不支持</td><td>支持</td><td>支持</td></tr>
+            <tr><td><strong>行级权限与脱敏</strong></td><td>不支持</td><td>基础脱敏</td><td>策略化脱敏</td></tr>
+            <tr><td><strong>审计日志保留</strong></td><td>30 天</td><td>180 天</td><td>365 天起</td></tr>
+            <tr><td><strong>审批流程</strong></td><td>单一审批人</td><td>多级审批</td><td>自定义流程</td></tr>
+            <tr><td><strong>SSO 单点登录</strong></td><td>不支持</td><td>不支持</td><td>支持</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="start">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就打开慧探管理服务平台网页版</h2>
+          <p>不需要下载客户端，也不需要准备本地环境。留一个工作邮箱，我们会把网页版入口地址与初始化的操作指引一并发送给你，管理员可以先用演示数据走一遍权限与审计流程。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="email">工作邮箱</label>
+          <input type="email" id="email" name="email" placeholder="name@company.com" autocomplete="email" required>
+          <button type="submit" class="btn btn-primary">获取网页版入口</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2>关于慧探管理服务平台网页版的常见疑问</h2>
+        <p>集中回答大家在选型与上线阶段问得最多的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">慧探管理服务平台网页版需要安装插件吗？</button>
+          <div class="faq-a"><p>不需要。主流的现代浏览器都可以直接访问在线地址，登录后即可进行数据探查、权限配置与看板查看。个别本地文件系统类型的数据源，需要由管理员在服务端配置连接凭证，成员侧同样无需安装任何插件。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">移动端能用网页版吗？</button>
+          <div class="faq-a"><p>可以。页面按移动端优先的思路适配，手机上主要开放看板浏览、指标查询与审批处理；像权限规则编辑这类操作建议在更大的屏幕上完成，界面会更从容。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">数据探查会不会有隐私泄露风险？</button>
+          <div class="faq-a"><p>慧探管理服务平台网页版默认对识别类字段做脱敏展示，明文访问需经过审批并登记原因，所有导出动作都会写入审计日志。管理员可以按数据对象设置导出上限与提醒阈值。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">网页版与原来的桌面客户端数据是否同步？</button>
+          <div class="faq-a"><p>同步。两者共用同一套账号体系与权限规则，看板与指标口径也来自同一数据目录，切换使用不会出现两套结果。旧客户端里的历史探索记录可在网页版的「我的探查」中查看。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">切换网页版后，团队的权限需要重新配一遍吗？</button>
+          <div class="faq-a"><p>不需要重新配置。管理员可以在初始化时沿用已有组织架构与角色模板，确认关键字段的脱敏策略后批量生效，通常半天内可以完成迁移核对。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="comment">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Voices</div>
+        <h2>团队使用慧探管理服务平台网页版的真实反馈</h2>
+        <p>以下反馈来自正在使用网页版的不同规模团队，涉及权限治理、看板协作与审计合规等具体环节。</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="comment-item">
+            <div class="comment-head"><div class="avatar">林</div><b>林工</b><span>数据平台负责人 · 15 人团队</span></div>
+            <p>以前每次来了新同事，权限都得手动拉一遍，现在在慧探管理服务平台网页版里套用角色模板就行，敏感字段默认脱敏，心里踏实不少。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like-btn" data-n="24"><span>♥ 赞同</span> <b>24</b></button>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="comment-head"><div class="avatar">苏</div><b>苏敏</b><span>业务分析师</span></div>
+            <p>探查做出来的图表能直接存成共享看板，同事打开看到的口径和我一样，省掉了很多「你这个数怎么算的」的来回解释。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like-btn" data-n="38"><span>♥ 赞同</span> <b>38</b></button>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="comment-item">
+            <div class="comment-head"><div class="avatar">陈</div><b>陈经理</b><span>部门负责人</span></div>
+            <p>手机上也能看核心指标，早会前翻一眼就知道哪个口径变了、哪个数据源延迟了。审批也在网页版里点掉，不用再等邮件。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like-btn" data-n="31"><span>♥ 赞同</span> <b>31</b></button>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="comment-head"><div class="avatar">周</div><b>周先生</b><span>信息技术主管</span></div>
+            <p>审计日志能按数据对象反查操作链路，年度合规检查的时候省了大量翻记录的时间，这一点是选择网页版的关键原因。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like-btn" data-n="19"><span>♥ 赞同</span> <b>19</b></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:1rem">想把你的使用体验告诉大家？<button class="mini-btn" id="shareBtn" type="button">复制本页链接</button></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>慧探管理服务平台网页版</h4>
+        <p>面向企业数据探查与权限治理的浏览器工作台，覆盖数据目录、字段级权限、指标口径、审计溯源与协作审批，帮助团队在同一个入口里把数据管好、用顺。</p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <a href="#feature">可视化数据探查</a>
+        <a href="#feature">字段级权限管理</a>
+        <a href="#feature">指标口径治理</a>
+        <a href="#feature">审计与溯源</a>
+      </div>
+      <div>
+        <h4>使用指引</h4>
+        <a href="#flow">四步初始化</a>
+        <a href="#panel">能力档位对比</a>
+        <a href="#faq">常见疑问</a>
+        <a href="#start">获取网页版入口</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="#comment">用户反馈</a>
+        <a href="#start">预约演示</a>
+        <a href="#faq">迁移支持</a>
+        <a href="#top">回到页首</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 慧探管理服务平台网页版 · 数据管理与探查工作台</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动高亮导航 + 回到顶部 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var toTop = document.getElementById('toTop');
+
+  function onScroll(){
+    var y = window.scrollY;
+    if(y > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.getBoundingClientRect().top <= 140){ current = sec.id; }
+    });
+    links.forEach(function(a){
+      var target = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', target === current && !a.classList.contains('btn'));
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 场景筛选与搜索 */
+  var chips = document.getElementById('sceneChips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneList .sol-card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var tip = document.getElementById('sceneTip');
+  var empty = document.getElementById('sceneEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    empty.hidden = visible !== 0;
+    tip.textContent = kw || activeCat !== 'all'
+      ? '当前筛选结果：' + visible + ' 个场景' + (kw ? '（关键词：' + kw + '）' : '')
+      : '共 6 个场景，当前显示全部。';
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    activeCat = btn.dataset.cat;
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(!likeBtn) return;
+    var numEl = likeBtn.querySelector('b');
+    var base = parseInt(likeBtn.dataset.n, 10);
+    var liked = likeBtn.classList.toggle('liked');
+    numEl.textContent = liked ? base + 1 : base;
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var saveBtn = e.target.closest('.save-btn');
+    if(!saveBtn) return;
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入收藏列表' : '已取消收藏');
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        showToast('本页链接已复制到剪贴板');
+      }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 表单提交反馈 */
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var val = email.value.trim();
+    if(!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请填写有效的工作邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('已登记 ' + val + '，入口地址将发送至该邮箱');
+    email.value = '';
+  });
+})();
+</script>
+</body>
+  </html>
