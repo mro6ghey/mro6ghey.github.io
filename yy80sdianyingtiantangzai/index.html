@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy80s电影天堂_怀旧老片片源自媒体_80年代经典电影观看指南</title>
+<meta name="description" content="yy80s电影天堂是专注80年代经典老片与怀旧影视片源的中文站点，提供片单推荐、修复版本对比、观影攻略与怀旧影讯解读。">
+<meta name="keywords" content="yy80s电影天堂,怀旧老片,80年代经典电影,老电影片源,电影天堂">
+<meta name="author" content="yy80s电影天堂">
+<meta property="og:type" content="website">
+<meta property="og:title" content="yy80s电影天堂_怀旧老片片源自媒体_80年代经典电影观看指南">
+<meta property="og:description" content="专注80年代经典老片与怀旧影视片源整理，片单推荐、修复版本对比、观影攻略与影讯解读。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#155063;
+  --brand-light:#3fa7c4;
+  --accent:#d9a86c;
+  --ink:#1d2b31;
+  --ink-soft:#4b6068;
+  --line:#dfe7ea;
+  --bg:#f4f8f9;
+  --bg-alt:#e8f1f4;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(21,80,99,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.1em}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:4px}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.3px;color:var(--brand-dark);
+}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.06em}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--bg-alt)}
+.main-nav{display:none}
+.main-nav.open{display:block}
+.main-nav ul{
+  list-style:none;margin:.4rem 0 0;padding:0;
+  display:flex;flex-direction:column;gap:.15rem;
+}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink);
+  font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover{background:var(--bg-alt);color:var(--brand-dark)}
+.header-tools{margin-left:auto;display:none}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .35rem .28rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;color:var(--ink);
+  width:11rem;font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#124a5c 0%,#1f6f8b 55%,#2f8fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:var(--max);margin:0 auto;
+  padding:4.2rem 1.1rem 3.4rem;
+  display:grid;gap:2rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:.5rem}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e6f4f8;max-width:44rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 .2rem}
+.tag{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  font-size:.82rem;color:#f2fbfd;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2b1c08}
+.btn-primary:hover{background:#e8bd86;color:#2b1c08}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{
+  position:relative;z-index:2;max-width:var(--max);margin:0 auto;
+  padding:0 1.1rem 2.6rem;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.8rem;color:#dceff5}
+
+/* ===== 通用 section ===== */
+section{padding:3rem 0}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft)}
+.alt{background:var(--bg-alt)}
+
+/* ===== 片单卡片 ===== */
+.grid-cards{
+  display:grid;grid-template-columns:1fr;gap:1.2rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);
+  border-color:var(--brand-light);
+  box-shadow:0 16px 38px rgba(21,80,99,.18);
+}
+.card figure{margin:0;position:relative;background:#0d3d4d}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(21,80,99,.85);color:#fff;font-size:.72rem;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;color:var(--brand-dark)}
+.card-body p{font-size:.93rem;color:var(--ink-soft);flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:.9rem;padding-top:.8rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--ink-soft);
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fdecec;border-color:#e59b9b;color:#b63b3b}
+
+/* ===== 筛选 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .2s ease;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;color:var(--ink-soft);
+}
+.no-result.show{display:block}
+
+/* ===== 图文两栏 ===== */
+.two-col{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
+.two-col figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.two-col figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.list-check{list-style:none;padding:0;margin:0}
+.list-check li{
+  position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-soft);
+}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding-bottom:1.6rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.78rem;top:.45rem;
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.timeline-item h3{margin-bottom:.25rem;color:var(--brand-dark)}
+.timeline-item .year{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.06em}
+.timeline-item p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--bg-alt)}
+.faq-q .chev{color:var(--brand);font-size:1.1rem;transition:transform .25s ease}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;
+  border-top:1px dashed var(--line);padding-top:.9rem;
+}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 互动条 ===== */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.mini-btn.saved{background:#eaf6fb;border-color:#9ed0e0;color:var(--brand-dark)}
+
+/* ===== Toast / 弹窗 ===== */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+  box-shadow:0 8px 24px rgba(21,80,99,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,40,50,.55);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:210;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:30rem;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(13,40,50,.35);
+}
+.modal h3{color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{
+  margin-top:.6rem;border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem 1.3rem;cursor:pointer;font-size:.9rem;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-dark)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0e3a49;color:#c9e2ea;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9fc2ce}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#c9e2ea}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8fb3c0;text-align:center;
+}
+
+/* ===== 回到顶部 ===== */
+#toTop{
+  position:fixed;right:1rem;bottom:1.4rem;z-index:120;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(21,80,99,.35);
+  opacity:0;visibility:hidden;transition:all .3s ease;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-dark)}
+
+/* ===== 响应式 ===== */
+@media (min-width:768px){
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .main-nav{display:block!important;margin-left:1.4rem}
+  .main-nav ul{flex-direction:row;margin:0;gap:.2rem}
+  .header-tools{display:block}
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{grid-template-columns:1.15fr .85fr;padding:5rem 1.1rem 3.6rem}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+  .timeline{padding-left:2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"yy80s电影天堂",
+  "alternateName":"yy80s电影天堂怀旧影视",
+  "url":"https://www.yy80s.com/",
+  "description":"yy80s电影天堂专注80年代经典老片与怀旧影视片源整理，提供片单推荐、修复版本对比、观影攻略与怀旧影讯解读。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"yy80s电影天堂",
+    "logo":"https://www.yy80s.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yy80s.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">80s</span>
+      <span>yy80s电影天堂<small>怀旧老片 · 片源整理</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#picks">老片片单</a></li>
+        <li><a href="#guide">观影攻略</a></li>
+        <li><a href="#versions">修复版本</a></li>
+        <li><a href="#timeline">年代脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input type="search" id="siteSearch" placeholder="搜索片名 / 导演 / 年份" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">yy80s电影天堂：在胶片颗粒里重看八十年代</h1>
+        <p class="lead">这里没有仓促的速食娱乐，只有一帧一帧被时间打磨过的老电影。yy80s电影天堂以怀旧老片为核心，把八十年代经典电影的片源线索、版本差异、观看顺序与幕后故事整理成可查阅、可收藏的长期档案，让每一次点开都是一次正经的回看。</p>
+        <div class="hero-tags">
+          <span class="tag">怀旧老片</span>
+          <span class="tag">80年代经典电影</span>
+          <span class="tag">老电影片源</span>
+          <span class="tag">修复版本</span>
+          <span class="tag">观影片单</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本季片单</a>
+          <a class="btn btn-ghost" href="#guide">先读观影攻略</a>
+        </div>
+      </div>
+      <div>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28)">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=60" alt="八十年代影院放映厅里的老式胶片放映机与银幕光影" loading="lazy">
+        </figure>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>186 部</b><span>已收录老片档案</span></div>
+      <div class="stat"><b>42 组</b><span>修复版本对比</span></div>
+      <div class="stat"><b>9 期</b><span>年度怀旧片单</span></div>
+      <div class="stat"><b>2026</b><span>内容持续更新中</span></div>
+    </div>
+  </section>
+
+  <!-- 片单 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Seasonal Picks</span>
+        <h2 id="picksTitle">本季 yy80s电影天堂 怀旧老片片单</h2>
+        <p>片单按题材与观看门槛分组，覆盖剧情、动作、喜剧、科幻动画四类。每部影片都标注了适合入门还是适合细读，方便你按当晚的状态挑选。以下条目均可通过下方标签筛选快速定位。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="片单筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="drama" role="tab" aria-selected="false">剧情</button>
+        <button class="filter-btn" data-filter="action" role="tab" aria-selected="false">动作</button>
+        <button class="filter-btn" data-filter="comedy" role="tab" aria-selected="false">喜剧</button>
+        <button class="filter-btn" data-filter="scifi" role="tab" aria-selected="false">科幻动画</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="老式电影摄影机与胶片卷盘的特写，代表八十年代剧情片片源" loading="lazy">
+            <span class="badge">剧情 · 入门</span>
+          </figure>
+          <div class="card-body">
+            <h3>《长街旧信》</h3>
+            <p>1984 年的小城故事，讲一家邮局的变迁与两代人的书信往来。老电影片源以城市电视台存档版流通，画面偏暖，对白密集，适合喜欢慢节奏叙事的观众作为怀旧老片的第一站。</p>
+            <div class="card-meta">
+              <span>1984 · 96 分钟</span>
+              <button class="like-btn" data-likes="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="黄沙公路航拍镜头，对应八十年代硬派动作片的开阔外景" loading="lazy">
+            <span class="badge">动作 · 细读</span>
+          </figure>
+          <div class="card-body">
+            <h3>《铁轨以北》</h3>
+            <p>1986 年的硬派公路动作片，实景拍摄的追车戏至今仍被影迷反复讨论。片源自带轻微划痕，反而是八十年代经典电影最好的质感注脚，建议佩戴耳机留意环境声层的处理。</p>
+            <div class="card-meta">
+              <span>1986 · 108 分钟</span>
+              <button class="like-btn" data-likes="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="comedy">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=60" alt="复古色调的电影院座椅与银幕，呼应八十年代市井喜剧的观影院线回忆" loading="lazy">
+            <span class="badge">喜剧 · 入门</span>
+          </figure>
+          <div class="card-body">
+            <h3>《三号楼的声音》</h3>
+            <p>1987 年市井喜剧代表作，一栋筒子楼里的邻里纠纷拍得又闹人又温柔。老电影片源保留了当年的方言配音声道，字幕为后期整理，适合想轻松看完一部老片源的周末夜晚。</p>
+            <div class="card-meta">
+              <span>1987 · 92 分钟</span>
+              <button class="like-btn" data-likes="114">♥ 114</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=800&q=60" alt="深空星云与宇宙意象，象征八十年代科幻动画对太空的浪漫想象" loading="lazy">
+            <span class="badge">科幻动画 · 细读</span>
+          </figure>
+          <div class="card-body">
+            <h3>《星尘班车》</h3>
+            <p>1985 年手绘科幻动画，讲述一辆穿行于轨道之间的小巴载着形形色色的乘客。原作以赛璐珞拍摄，现存片源经逐帧除尘处理，是 yy80s电影天堂 收录里修复痕迹最克制的一部。</p>
+            <div class="card-meta">
+              <span>1985 · 74 分钟</span>
+              <button class="like-btn" data-likes="88">♥ 88</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="暖色调的室内放映空间与旧片盒，表现老电影片源整理与保存场景" loading="lazy">
+            <span class="badge">剧情 · 细读</span>
+          </figure>
+          <div class="card-body">
+            <h3>《河湾小学》</h3>
+            <p>1988 年乡村题材作品，全片几乎没有配乐，依靠自然光与现场声完成记录式叙事。片源来自地方影像馆的转录版本，对比度偏低但细节完整，适合在暗光环境下安静观看。</p>
+            <div class="card-meta">
+              <span>1988 · 101 分钟</span>
+              <button class="like-btn" data-likes="142">♥ 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=60" alt="夜色中的旧车灯与湿路面，体现八十年代动作片常见的夜景实拍风格" loading="lazy">
+            <span class="badge">动作 · 入门</span>
+          </figure>
+          <div class="card-body">
+            <h3>《夜班警钟》</h3>
+            <p>1989 年城市警匪片，节奏明快，人物群像描写扎实。该片流传着多个剪辑版本，本页收录的片源为 112 分钟完整版，含当年院线删减的两场夜景对手戏。</p>
+            <div class="card-meta">
+              <span>1989 · 112 分钟</span>
+              <button class="like-btn" data-likes="105">♥ 105</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">没有找到符合条件的怀旧老片片单，试试其他标签或清空筛选条件。</div>
+
+      <div class="action-bar">
+        <button class="mini-btn" id="saveBtn">☆ 收藏本季片单</button>
+        <button class="mini-btn" id="copyBtn">复制本页链接</button>
+        <button class="mini-btn" id="shareBtn">分享给影迷</button>
+        <button class="mini-btn" id="reportBtn">反馈片源问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影攻略 -->
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">老电影片源怎么看：一份可执行的观影攻略</h2>
+        <p>八十年代经典电影的魅力在于它的"不完美"。分辨率、声道、画幅比例都会影响观感，与其一味追求最清晰的版本，不如先弄清楚这部片子在当年是怎么被看到的，再决定用哪种方式重看。</p>
+      </div>
+
+      <div class="two-col">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=60" alt="观众在放映厅内观看银幕，说明八十年代老片源的正确观影环境" loading="lazy">
+        </figure>
+        <div>
+          <h3>建立属于你的老片观看顺序</h3>
+          <p>怀旧老片的观看体验高度依赖顺序。建议先看当年最主流、最容易理解的类型片，建立对时代语汇的整体印象；再进入风格化明显的作者电影，最后才处理那些失传片段较多的冷门片源。</p>
+          <ul class="list-check">
+            <li>先确认画幅比例，4:3 与 16:9 的取舍决定观感基准。</li>
+            <li>优先选择带有原始字幕或同期声的片源，避免多次翻译造成的语义漂移。</li>
+            <li>每次只专注一部，把字幕之外的环境声听完整，八十年代录音普遍保留了大量现场声。</li>
+            <li>记录观后印象短句，三个月后回看，你会发现自己对老片源的理解发生了变化。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.6rem">
+        <div>
+          <h3>片源质量的三条判断标准</h3>
+          <p>在公开渠道寻找老电影片源时，信息完整度比清晰度更重要。一部 eighty 年代的老片，只要保留了原始片头字幕、完整的时长与正确的声道，即便有轻微噪点，也通常值得优先选择。反过来，过度锐化、强行放大、音轨重混的版本，往往已经丢掉了原作的气质。</p>
+          <p>yy80s电影天堂 在整理片源时坚持标注来源与处理方式，让读者能自行判断这版是否适合自己。若你不确定从哪一版开始，建议先用归档版看一遍剧情，再用修复版回看细节。</p>
+          <div class="action-bar">
+            <button class="mini-btn" id="authorBtn">查看整理者信息</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=60" alt="暗房中检查胶片与档案盒的场景，说明老片源的归档与质量判断流程" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 修复版本对比 -->
+  <section id="versions" aria-labelledby="versionsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Restoration</span>
+        <h2 id="versionsTitle">修复版本对比：看清一部老片被改动了什么</h2>
+        <p>同一部八十年代经典电影，可能同时存在电视转录版、院线版、馆藏修复版三种以上流通形态。把差异摊开来看，比争论谁更"正确"更有意义。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1447821750503-3e166f6a0a49?auto=format&fit=crop&w=800&q=60" alt="放映机与胶片盘并列的老片修复档案画面，展示电视转录版与修复版的差异" loading="lazy">
+            <span class="badge">电视转录版</span>
+          </figure>
+          <div class="card-body">
+            <h3>同期转录 · 最接近当年记忆</h3>
+            <p>色彩偏暖、对比度柔和，通常带有当年的台标与插播字幕。虽然清晰度有限，但它保留了观众第一次看到这部片源时的完整语境，是怀旧老片爱好者最常回看的形态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=60" alt="人物侧脸与胶片质感光线，对应馆藏修复版对人物细节的还原" loading="lazy">
+            <span class="badge">馆藏修复版</span>
+          </figure>
+          <div class="card-body">
+            <h3>逐帧除尘 · 细节最完整</h3>
+            <p>以原始底片为基准进行扫描与除尘，画面干净、层次分明，暗部保留的信息远多于转录版。但部分修复会压掉原本的颗粒感，观看时需要适应这种"变清楚了"的落差。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=800&q=60" alt="电影放映灯投射的光束穿过黑暗空间，象征八十年代院线完整版的光影质感" loading="lazy">
+            <span class="badge">院线完整版</span>
+          </figure>
+          <div class="card-body">
+            <h3>时长最全 · 含删减片段</h3>
+            <p>补回了当年因排片被剪掉的两三场戏，人物动机因此更完整。这类片源适合已经看过一遍、希望进一步理解导演原始构想的观众，但不适合作为第一次接触的入口。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 年代脉络 -->
+  <section id="timeline" class="alt" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">八十年代经典电影的时间脉络</h2>
+        <p>按年份梳理出的几个关键节点，帮助你理解为什么某些片源至今仍在被反复讨论。每条记录都对应 yy80s电影天堂 收录中的代表性条目。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="year">1982</span>
+          <h3>题材转向现实生活</h3>
+          <p>家庭伦理与小镇群像开始成为主流，镜头从宏大叙事退回到厨房与楼道，怀旧老片的温度感由此确立。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">1984</span>
+          <h3>声画语言的全面成熟</h3>
+          <p>同期录音技术普及，环境声成为叙事的一部分。这一时期的八十年代经典电影往往拥有今天听来仍不显过时的声音层次。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">1986</span>
+          <h3>类型片的黄金年份</h3>
+          <p>动作、喜剧、警匪片同时出现高密度产出，实景拍摄与长镜头调度形成鲜明风格，老电影片源也因此更需要完整时长支撑观感。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">1988</span>
+          <h3>手绘动画与实验作品</h3>
+          <p>赛璐珞动画进入高产期，一批带有强烈个人风格的实验短片面世，现存的修复工作主要围绕逐帧除尘与色彩还原展开。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">1989</span>
+          <h3>城市题材的收束与延续</h3>
+          <p>夜班、街头、电台成为高频意象，城市生活的复杂感被压缩进九十多分钟的银幕时间里，成为此后多年怀旧片单的核心素材。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 yy80s电影天堂 的常见问答</h2>
+        <p>把影迷常问的问题集中在这里，点击标题即可展开答案。若没有覆盖到你的疑问，可以通过上方反馈入口告诉我们。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">yy80s电影天堂 主要整理哪些类型的怀旧老片？<span class="chev">＋</span></button>
+        <div class="faq-a">内容重心放在八十年代出品的剧情、动作、喜剧与手绘科幻动画四类，兼顾少量同期的纪录片与实验短片。收录标准是"值得被完整观看一次"，而不是数量堆砌。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">同一部老电影为什么会出现多个片源版本？<span class="chev">＋</span></button>
+        <div class="faq-a">来源不同是最主要的原因：电视转录版、院线完整版、馆藏修复版各自对应不同的存档过程。老电影片源之间的差异集中体现在画幅、时长、色彩与声道上，建议先看剧情再比较细节。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">修复版本一定比老转录版更值得看吗？<span class="chev">＋</span></button>
+        <div class="faq-a">不一定。修复版在清晰度与细节上占优，但部分处理会削弱当年的颗粒质感；转录版则保留了完整的年代语境。两者更像互补关系，取决于你是想研究画面，还是想重温记忆。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手应该从哪一部 80年代经典电影 开始？<span class="chev">＋</span></button>
+        <div class="faq-a">推荐从时长在 90 分钟上下、对白密集、冲突清晰的市井喜剧或剧情片入手。这类片源观影门槛低，容易建立对八十年代的语汇认知，再逐步进入风格更强烈的动作片与实验作品。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">站内片单会定期更新吗？<span class="chev">＋</span></button>
+        <div class="faq-a">片单按季度整理，同时会根据读者的反馈补充冷门条目。更新记录会同步体现在页面统计数字与时间脉络栏目中，方便长期跟踪。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>yy80s电影天堂</h4>
+      <p>专注八十年代经典电影与怀旧老片的片源整理、版本对比与观影攻略记录。本页内容为长期档案式更新，欢迎影迷持续回访。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#picks">本季片单</a></li>
+        <li><a href="#guide">观影攻略</a></li>
+        <li><a href="#versions">修复版本</a></li>
+        <li><a href="#timeline">年代脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门标签</h4>
+      <ul>
+        <li>怀旧老片</li>
+        <li>老电影片源</li>
+        <li>80年代经典电影</li>
+        <li>胶片颗粒</li>
+        <li>观影片单</li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容说明</h4>
+      <ul>
+        <li>片源线索仅供学习与怀旧参考</li>
+        <li>请支持正版影像资料发行</li>
+        <li>更新日期：2026 年 12 月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 yy80s电影天堂 · 怀旧老片片源档案 · 内容持续更新中</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose">好的，我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 1024){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 片单标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  function runSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    if(!kw){
+      applyFilter();
+      showToast('请输入片名、导演或年份进行搜索');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+    toast.textContent = visible > 0 ? '已找到 ' + visible + ' 部相关怀旧老片' : '没有找到匹配的片源，换个关键词试试';
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch();
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.likes, 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.likes = n;
+      btn.innerHTML = '♥ ' + n;
+    });
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.textContent = saved ? '★ 已收藏本季片单' : '☆ 收藏本季片单';
+    showToast(saved ? '已加入收藏，下次可直接查看本季片单' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: 'yy80s电影天堂 怀旧老片片单',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示：把地址栏链接发给影迷好友即可');
+    }
+  });
+
+  /* 举报反馈 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    openModal('片源问题反馈已收到', '感谢你为 yy80s电影天堂 的片源档案提供线索。我们会在核对画幅、时长与声道信息后更新对应条目，并在下次片单整理时同步标注。');
+  });
+
+  /* 作者信息 */
+  var authorBtn = document.getElementById('authorBtn');
+  authorBtn.addEventListener('click', function(){
+    openModal('整理者信息', '本栏目由 yy80s电影天堂 片源档案小组维护，成员长期从事老电影转录比对与观影笔记整理，专注八十年代影像的版本考据与可读性写作。');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+        </html>
